@@ -1,0 +1,35 @@
+# Virtual environments
+env/
+.venv/
+venv/
+ENV/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+
+# Test & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime SQLite databases, checkpoints & generated raw data
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+checkpoints/*.pt
+data/*.parquet
+*.log
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+key,method,privacy,noise_multiplier,delta,loss,accuracy,precision,recall,f1,auc_roc,cumulative_epsilon,training_time_s
+centralised,Centralised (Pooled),none,0.0,0.0,0.135482,0.9646,0.31686,0.47807,0.381119,0.859706,0.0,9.53
+fl_no_dp,"FL (FedAvg, no DP)",none,0.0,0.0,0.132045,0.9681,0.35082,0.469298,0.401501,0.84905,0.0,28.87
+fl_dp_low_noise,"TrustFed DP (Low Noise, σ=0.6)","Local DP (gaussian, σ=0.6)",0.6,1e-05,0.126249,0.9643,0.309735,0.460526,0.37037,0.850088,14.85347,34.08
+fl_dp_moderate,"TrustFed DP (Moderate, σ=1.1)","Local DP (gaussian, σ=1.1)",1.1,1e-05,0.132949,0.9629,0.29745,0.460526,0.361446,0.850589,7.889705,34.37
+fl_dp_strong,"TrustFed DP (Strong Privacy, σ=2.0)","Local DP (gaussian, σ=2.0)",2.0,1e-05,0.137425,0.9633,0.293769,0.434211,0.350442,0.852151,4.276318,35.41

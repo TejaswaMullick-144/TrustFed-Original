@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "trustfed"
+version = "1.0.0"
+description = "Privacy-Preserving Federated Learning for Financial Fraud Detection"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "TrustFed Authors" }]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["trustfed*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.pyright]
+pythonVersion = "3.10"
+typeCheckingMode = "basic"
